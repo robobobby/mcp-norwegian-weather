@@ -1,0 +1,16 @@
+{
+  "name": "mcp-norwegian-weather",
+  "version": "0.1.0",
+  "description": "MCP server for Norwegian weather using MET Norway (yr.no) Locationforecast 2.0",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": { "mcp-norwegian-weather": "src/index.js" },
+  "scripts": { "start": "node src/index.js" },
+  "keywords": ["mcp", "norway", "norwegian", "weather", "met", "yr"],
+  "author": "robobobby",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.0.0"
+  }
+}
